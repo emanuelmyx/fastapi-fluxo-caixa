@@ -1,0 +1,5 @@
+fastapi>=0.115,<1.0
+sqlalchemy>=2.0,<2.1
+psycopg2-binary>=2.9,<3.0
+pydantic-settings>=2.4,<3.0
+mangum>=0.17,<1.0
